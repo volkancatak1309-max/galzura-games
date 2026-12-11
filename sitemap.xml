@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://games.galzura.com/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tr/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tintlore/privacy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/tintlore/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/tintlore/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/tintlore/privacy/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tr/tintlore/gizlilik/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/tintlore/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/tintlore/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/tintlore/privacy/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tintlore/support/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/tintlore/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/tintlore/destek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/tintlore/support/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tr/tintlore/destek/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/tintlore/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/tintlore/destek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/tintlore/support/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/brixodus/privacy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/brixodus/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/brixodus/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/brixodus/privacy/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tr/brixodus/gizlilik/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/brixodus/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/brixodus/gizlilik/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/brixodus/privacy/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/brixodus/support/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/brixodus/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/brixodus/destek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/brixodus/support/"/>
+  </url>
+  <url>
+    <loc>https://games.galzura.com/tr/brixodus/destek/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://games.galzura.com/brixodus/support/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://games.galzura.com/tr/brixodus/destek/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://games.galzura.com/brixodus/support/"/>
+  </url>
+</urlset>

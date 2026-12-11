@@ -1,0 +1,21 @@
+# Galzura Games
+
+> Games published by Galzura Software. This site holds the privacy policy and support page of each game. Contact: games@galzura.com
+
+## Tintlore
+
+A calm hidden-object game: find each item in a black-and-white scene and watch it fill with colour.
+
+- [Tintlore privacy policy](https://games.galzura.com/tintlore/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Tintlore support](https://games.galzura.com/tintlore/support/): contact email and answers about progress, hints, sound and deleting data.
+- [Tintlore gizlilik politikası (Türkçe)](https://games.galzura.com/tr/tintlore/gizlilik/)
+- [Tintlore destek (Türkçe)](https://games.galzura.com/tr/tintlore/destek/)
+
+## Brixodus
+
+A block-sliding puzzle game: drag each brick out through the gate of its colour.
+
+- [Brixodus privacy policy](https://games.galzura.com/brixodus/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Brixodus support](https://games.galzura.com/brixodus/support/): contact email and answers about progress, hints, sound and deleting data.
+- [Brixodus gizlilik politikası (Türkçe)](https://games.galzura.com/tr/brixodus/gizlilik/)
+- [Brixodus destek (Türkçe)](https://games.galzura.com/tr/brixodus/destek/)
