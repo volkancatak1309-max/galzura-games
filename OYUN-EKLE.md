@@ -1,6 +1,6 @@
 # Yeni oyun ekleme
 
-Site düz HTML: derleme yok. Her oyunun 4 sayfası var. Örnek olarak `tintlore` kopyalanır.
+Site düz HTML: derleme yok. Her oyunun 4 sayfası var. Örnek olarak `peek-and-paint` kopyalanır.
 
 | Sayfa | EN | TR |
 |---|---|---|
@@ -9,15 +9,15 @@ Site düz HTML: derleme yok. Her oyunun 4 sayfası var. Örnek olarak `tintlore`
 
 ## 1. Klasörleri kopyala
 
-- `tintlore/` → `<oyun>/` (içinde `privacy/` ve `support/`)
-- `tr/tintlore/` → `tr/<oyun>/` (içinde `gizlilik/` ve `destek/`)
+- `peek-and-paint/` → `<oyun>/` (içinde `privacy/` ve `support/`)
+- `tr/peek-and-paint/` → `tr/<oyun>/` (içinde `gizlilik/` ve `destek/`)
 
 `<oyun>` küçük harf olmalı, boşluk ve Türkçe harf içermemeli (ör. `tuglo`). Bu ad adrese girer; mağazaya verildikten sonra değiştirme.
 
 ## 2. Kopyalanan 4 `index.html` dosyasında 5 alanı değiştir
 
-1. **Oyun adı:** `Tintlore` → yeni ad. Dosyanın her yerinde değişir: title, H1, metin, kırıntı, JSON-LD.
-2. **Klasör adı:** `tintlore` → `<oyun>`. canonical, hreflang, JSON-LD ve bağlantılarda geçer.
+1. **Oyun adı:** `Peek & Paint` → yeni ad (HTML metninde `Peek &amp; Paint`, JSON-LD içinde `Peek & Paint` yazılı). Dosyanın her yerinde değişir: title, H1, metin, kırıntı, JSON-LD.
+2. **Klasör adı:** `peek-and-paint` → `<oyun>`. canonical, hreflang, JSON-LD ve bağlantılarda geçer.
 3. **Tür:** EN `hidden-object game`, TR `gizli nesne oyunu`. Gizlilik sayfasında description'da ve ilk paragrafta, destek sayfasında description'da geçer. TR'de ek uyumuna bak: "bir … oyunudur".
 4. **Yürürlük tarihi:** gizlilik sayfalarında `12 December 2026` / `12 Aralık 2026`.
 5. **Oyuna özel SSS cevapları:** destek sayfalarında "How do hints work?" ve "How do I turn the sound off?" (TR: ipuçları, ses). Yalnız oyunda gerçekten olanı yaz: düğmenin oyundaki adını koddan oku.
@@ -25,7 +25,7 @@ Site düz HTML: derleme yok. Her oyunun 4 sayfası var. Örnek olarak `tintlore`
 1. ve 2. alan için tek komut yeter. Dosyalar LF satır sonlu, o yüzden Git Bash `sed -i` güvenli:
 
 ```sh
-sed -i 's/Tintlore/Yeniad/g; s/tintlore/yeniad/g' yeniad/*/index.html tr/yeniad/*/index.html
+sed -i 's/Peek &amp; Paint/Yeniad/g; s/Peek & Paint/Yeniad/g; s/peek-and-paint/yeniad/g' yeniad/*/index.html tr/yeniad/*/index.html
 ```
 
 > **Dikkat:** gizlilik metni şunu söyler: veri toplanmaz; hesap, reklam ve uygulama içi satın alma yok; ilerleme yalnız cihazda. Yeni oyunda reklam, analiz aracı, satın alma, hesap ya da sunucu varsa metni kopyalamakla yetinme, yeniden yaz. Mağaza veri beyanları da buna göre doldurulur.

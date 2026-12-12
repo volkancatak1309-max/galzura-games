@@ -2,14 +2,14 @@
 
 > Games published by Galzura Software. This site holds the privacy policy and support page of each game. Contact: games@galzura.com
 
-## Tintlore
+## Peek & Paint
 
 A calm hidden-object game: find each item in a black-and-white scene and watch it fill with colour.
 
-- [Tintlore privacy policy](https://games.galzura.com/tintlore/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
-- [Tintlore support](https://games.galzura.com/tintlore/support/): contact email and answers about progress, hints, sound and deleting data.
-- [Tintlore gizlilik politikası (Türkçe)](https://games.galzura.com/tr/tintlore/gizlilik/)
-- [Tintlore destek (Türkçe)](https://games.galzura.com/tr/tintlore/destek/)
+- [Peek & Paint privacy policy](https://games.galzura.com/peek-and-paint/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Peek & Paint support](https://games.galzura.com/peek-and-paint/support/): contact email and answers about progress, hints, sound and deleting data.
+- [Peek & Paint gizlilik politikası (Türkçe)](https://games.galzura.com/tr/peek-and-paint/gizlilik/)
+- [Peek & Paint destek (Türkçe)](https://games.galzura.com/tr/peek-and-paint/destek/)
 
 ## Tuglo
 
