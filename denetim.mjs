@@ -1,6 +1,6 @@
 // Galzura Games site denetimi — yalnız Node yerleşikleri (Node 22+, global fetch + WebSocket).
 // Kullanım:  node denetim.mjs                 (bütün denetimler)
-//            node denetim.mjs --ekran <klasör> (ayrıca ana sayfa + Tintlore gizlilik, 390 ve 1440 görüntüsü)
+//            node denetim.mjs --ekran <klasör> (ayrıca ana sayfa + Tintlore ve Tuglo gizlilik, 390 ve 1440 görüntüsü)
 // Chrome yolu farklıysa: CHROME="C:/.../chrome.exe" node denetim.mjs
 import http from 'node:http';
 import { readFileSync, existsSync, statSync, readdirSync, mkdirSync, writeFileSync, mkdtempSync } from 'node:fs';
@@ -209,7 +209,7 @@ try {
   }
   if (EKRAN) {
     mkdirSync(EKRAN, { recursive: true });
-    for (const [yol, ad] of [['/', 'ana'], ['/tintlore/privacy/', 'tintlore-gizlilik']]) {
+    for (const [yol, ad] of [['/', 'ana'], ['/tintlore/privacy/', 'tintlore-gizlilik'], ['/tuglo/privacy/', 'tuglo-gizlilik']]) {
       for (const [en, boy, dsf] of [[390, 844, 2], [1440, 900, 1]]) {
         await ac(yol, en, boy, dsf);
         const { data } = await g('Page.captureScreenshot', { format: 'png', captureBeyondViewport: true });

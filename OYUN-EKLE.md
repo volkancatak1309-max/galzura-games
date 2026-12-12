@@ -12,7 +12,7 @@ Site düz HTML: derleme yok. Her oyunun 4 sayfası var. Örnek olarak `tintlore`
 - `tintlore/` → `<oyun>/` (içinde `privacy/` ve `support/`)
 - `tr/tintlore/` → `tr/<oyun>/` (içinde `gizlilik/` ve `destek/`)
 
-`<oyun>` küçük harf olmalı, boşluk ve Türkçe harf içermemeli (ör. `brixodus`). Bu ad adrese girer; mağazaya verildikten sonra değiştirme.
+`<oyun>` küçük harf olmalı, boşluk ve Türkçe harf içermemeli (ör. `tuglo`). Bu ad adrese girer; mağazaya verildikten sonra değiştirme.
 
 ## 2. Kopyalanan 4 `index.html` dosyasında 5 alanı değiştir
 

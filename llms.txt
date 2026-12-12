@@ -11,11 +11,11 @@ A calm hidden-object game: find each item in a black-and-white scene and watch i
 - [Tintlore gizlilik politikası (Türkçe)](https://games.galzura.com/tr/tintlore/gizlilik/)
 - [Tintlore destek (Türkçe)](https://games.galzura.com/tr/tintlore/destek/)
 
-## Brixodus
+## Tuglo
 
 A block-sliding puzzle game: drag each brick out through the gate of its colour.
 
-- [Brixodus privacy policy](https://games.galzura.com/brixodus/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
-- [Brixodus support](https://games.galzura.com/brixodus/support/): contact email and answers about progress, hints, sound and deleting data.
-- [Brixodus gizlilik politikası (Türkçe)](https://games.galzura.com/tr/brixodus/gizlilik/)
-- [Brixodus destek (Türkçe)](https://games.galzura.com/tr/brixodus/destek/)
+- [Tuglo privacy policy](https://games.galzura.com/tuglo/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Tuglo support](https://games.galzura.com/tuglo/support/): contact email and answers about progress, hints, sound and deleting data.
+- [Tuglo gizlilik politikası (Türkçe)](https://games.galzura.com/tr/tuglo/gizlilik/)
+- [Tuglo destek (Türkçe)](https://games.galzura.com/tr/tuglo/destek/)
