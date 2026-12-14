@@ -1,0 +1,1181 @@
+{
+ "id": "harita-04",
+ "ad": {
+  "tr": "Saatçi Atölyesi",
+  "en": "The Clockmaker's Workshop"
+ },
+ "renkli": "harita-04/renkli.webp",
+ "cizgi": "harita-04/cizgi.webp",
+ "maske": "harita-04/maske.png",
+ "genislik": 1792,
+ "yukseklik": 2400,
+ "nesneler": [
+  {
+   "id": "kure",
+   "deger": 2,
+   "ad": {
+    "tr": "Dünya küresi",
+    "en": "Globe"
+   },
+   "arti": [
+    [
+     1373,
+     804
+    ]
+   ],
+   "kutu": [
+    1323,
+    748,
+    1425,
+    888
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1315,
+      740
+     ],
+     [
+      1433,
+      740
+     ],
+     [
+      1433,
+      896
+     ],
+     [
+      1315,
+      896
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1373,
+    804
+   ]
+  },
+  {
+   "id": "at",
+   "deger": 3,
+   "ad": {
+    "tr": "Tahta at figürü",
+    "en": "Wooden Horse"
+   },
+   "arti": [
+    [
+     1270,
+     1010
+    ]
+   ],
+   "kutu": [
+    1230,
+    971,
+    1338,
+    1063
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1224,
+      965
+     ],
+     [
+      1344,
+      965
+     ],
+     [
+      1344,
+      1069
+     ],
+     [
+      1224,
+      1069
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1270,
+    1010
+   ]
+  },
+  {
+   "id": "robot",
+   "deger": 5,
+   "ad": {
+    "tr": "Oyuncak robot",
+    "en": "Toy Robot"
+   },
+   "arti": [
+    [
+     1287,
+     1182
+    ],
+    [
+     1287,
+     1142
+    ],
+    [
+     1287,
+     1244
+    ],
+    [
+     1257,
+     1197
+    ]
+   ],
+   "kutu": [
+    1247,
+    1120,
+    1317,
+    1254
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1241,
+      1114
+     ],
+     [
+      1323,
+      1114
+     ],
+     [
+      1323,
+      1260
+     ],
+     [
+      1241,
+      1260
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    1287,
+    1182
+   ]
+  },
+  {
+   "id": "kahve-degirmeni",
+   "deger": 7,
+   "ad": {
+    "tr": "Kahve değirmeni",
+    "en": "Coffee Grinder"
+   },
+   "arti": [
+    [
+     878,
+     839
+    ]
+   ],
+   "kutu": [
+    844,
+    779,
+    922,
+    879
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      838,
+      773
+     ],
+     [
+      928,
+      773
+     ],
+     [
+      928,
+      885
+     ],
+     [
+      838,
+      885
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    878,
+    839
+   ]
+  },
+  {
+   "id": "mum",
+   "deger": 10,
+   "ad": {
+    "tr": "Mum",
+    "en": "Candle"
+   },
+   "arti": [
+    [
+     736,
+     1472
+    ]
+   ],
+   "kutu": [
+    692,
+    1419,
+    790,
+    1524
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      686,
+      1413
+     ],
+     [
+      796,
+      1413
+     ],
+     [
+      796,
+      1530
+     ],
+     [
+      686,
+      1530
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    736,
+    1472
+   ]
+  },
+  {
+   "id": "tuy",
+   "deger": 11,
+   "ad": {
+    "tr": "Tüy kalem",
+    "en": "Quill"
+   },
+   "arti": [
+    [
+     852,
+     1370
+    ],
+    [
+     877,
+     1320
+    ],
+    [
+     832,
+     1430
+    ]
+   ],
+   "kutu": [
+    814,
+    1282,
+    900,
+    1462
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      808,
+      1276
+     ],
+     [
+      906,
+      1276
+     ],
+     [
+      906,
+      1468
+     ],
+     [
+      808,
+      1468
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [
+    [
+     827,
+     1482
+    ]
+   ],
+   "elle": true,
+   "nokta": [
+    852,
+    1370
+   ]
+  },
+  {
+   "id": "makara",
+   "deger": 14,
+   "ad": {
+    "tr": "İplik makarası",
+    "en": "Spool of Thread"
+   },
+   "arti": [
+    [
+     264,
+     1661
+    ]
+   ],
+   "kutu": [
+    239,
+    1606,
+    299,
+    1693
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      233,
+      1600
+     ],
+     [
+      305,
+      1600
+     ],
+     [
+      305,
+      1699
+     ],
+     [
+      233,
+      1699
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    264,
+    1661
+   ]
+  },
+  {
+   "id": "deniz-kabugu",
+   "deger": 17,
+   "ad": {
+    "tr": "Deniz kabuğu",
+    "en": "Seashell"
+   },
+   "arti": [
+    [
+     1524,
+     1449
+    ],
+    [
+     1504,
+     1424
+    ],
+    [
+     1554,
+     1449
+    ]
+   ],
+   "kutu": [
+    1482,
+    1392,
+    1582,
+    1464
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1476,
+      1386
+     ],
+     [
+      1588,
+      1386
+     ],
+     [
+      1588,
+      1470
+     ],
+     [
+      1476,
+      1470
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [
+    [
+     1564,
+     1384
+    ]
+   ],
+   "elle": true,
+   "nokta": [
+    1524,
+    1449
+   ]
+  },
+  {
+   "id": "yelkenli",
+   "deger": 19,
+   "ad": {
+    "tr": "Model yelkenli",
+    "en": "Model Sailboat"
+   },
+   "arti": [
+    [
+     1296,
+     1772
+    ],
+    [
+     1246,
+     1797
+    ],
+    [
+     1321,
+     1787
+    ],
+    [
+     1286,
+     1832
+    ]
+   ],
+   "kutu": [
+    1218,
+    1690,
+    1354,
+    1850
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1212,
+      1684
+     ],
+     [
+      1360,
+      1684
+     ],
+     [
+      1360,
+      1856
+     ],
+     [
+      1212,
+      1856
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    1296,
+    1772
+   ]
+  },
+  {
+   "id": "kese",
+   "deger": 20,
+   "ad": {
+    "tr": "Para kesesi",
+    "en": "Coin Purse"
+   },
+   "arti": [
+    [
+     1048,
+     1960
+    ]
+   ],
+   "kutu": [
+    986,
+    1903,
+    1105,
+    2023
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      979,
+      1896
+     ],
+     [
+      1112,
+      1896
+     ],
+     [
+      1112,
+      2030
+     ],
+     [
+      979,
+      2030
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1048,
+    1960
+   ]
+  },
+  {
+   "id": "fare",
+   "deger": 21,
+   "ad": {
+    "tr": "Oyuncak fare",
+    "en": "Toy Mouse"
+   },
+   "arti": [
+    [
+     588,
+     1978
+    ],
+    [
+     628,
+     1973
+    ],
+    [
+     558,
+     1993
+    ]
+   ],
+   "kutu": [
+    540,
+    1918,
+    680,
+    2026
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      534,
+      1912
+     ],
+     [
+      686,
+      1912
+     ],
+     [
+      686,
+      2032
+     ],
+     [
+      534,
+      2032
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    588,
+    1978
+   ]
+  },
+  {
+   "id": "pense",
+   "deger": 23,
+   "ad": {
+    "tr": "Pense",
+    "en": "Pliers"
+   },
+   "arti": [
+    [
+     350,
+     2183
+    ],
+    [
+     370,
+     2123
+    ],
+    [
+     290,
+     2243
+    ],
+    [
+     325,
+     2233
+    ]
+   ],
+   "kutu": [
+    248,
+    2083,
+    395,
+    2270
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      242,
+      2077
+     ],
+     [
+      401,
+      2077
+     ],
+     [
+      401,
+      2276
+     ],
+     [
+      242,
+      2276
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [
+    [
+     398,
+     2198
+    ]
+   ],
+   "elle": true,
+   "nokta": [
+    350,
+    2183
+   ]
+  }
+ ],
+ "bonus": {
+  "id": "altin-fener",
+  "deger": 200,
+  "ad": {
+   "tr": "Altın Fener",
+   "en": "Golden Lantern"
+  },
+  "arti": [
+   [
+    1645,
+    1636
+   ],
+   [
+    1645,
+    1566
+   ],
+   [
+    1645,
+    1678
+   ],
+   [
+    1620,
+    1611
+   ]
+  ],
+  "kutu": [
+   1610,
+   1544,
+   1680,
+   1688
+  ],
+  "sekil": {
+   "tur": "cokgen",
+   "noktalar": [
+    [
+     1604,
+     1538
+    ],
+    [
+     1686,
+     1538
+    ],
+    [
+     1686,
+     1694
+    ],
+    [
+     1604,
+     1694
+    ]
+   ]
+  },
+  "yumusat": true,
+  "eksi": [],
+  "elle": true,
+  "doldur": true,
+  "nokta": [
+   1645,
+   1636
+  ]
+ },
+ "yedekNesneler": [
+  {
+   "id": "kafes",
+   "deger": 1,
+   "ad": {
+    "tr": "Kuş kafesi",
+    "en": "Birdcage"
+   },
+   "arti": [
+    [
+     1654,
+     393
+    ]
+   ],
+   "kutu": [
+    1574,
+    248,
+    1740,
+    431
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1564,
+      238
+     ],
+     [
+      1750,
+      238
+     ],
+     [
+      1750,
+      441
+     ],
+     [
+      1564,
+      441
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1654,
+    393
+   ],
+   "kafesBosluk": "0058-r2"
+  },
+  {
+   "id": "mizika",
+   "deger": 4,
+   "ad": {
+    "tr": "Mızıka",
+    "en": "Harmonica"
+   },
+   "arti": [
+    [
+     1389,
+     1048
+    ]
+   ],
+   "kutu": [
+    1310,
+    1025,
+    1437,
+    1076
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1303,
+      1018
+     ],
+     [
+      1444,
+      1018
+     ],
+     [
+      1444,
+      1083
+     ],
+     [
+      1303,
+      1083
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1389,
+    1048
+   ]
+  },
+  {
+   "id": "zil",
+   "deger": 6,
+   "ad": {
+    "tr": "Pirinç zil",
+    "en": "Brass Bell"
+   },
+   "arti": [
+    [
+     150,
+     1027
+    ]
+   ],
+   "kutu": [
+    119,
+    965,
+    187,
+    1057
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      113,
+      959
+     ],
+     [
+      193,
+      959
+     ],
+     [
+      193,
+      1063
+     ],
+     [
+      113,
+      1063
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    150,
+    1027
+   ]
+  },
+  {
+   "id": "gozluk",
+   "deger": 8,
+   "ad": {
+    "tr": "Gözlük",
+    "en": "Spectacles"
+   },
+   "arti": [
+    [
+     563,
+     1310
+    ]
+   ],
+   "kutu": [
+    511,
+    1291,
+    602,
+    1329
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      505,
+      1285
+     ],
+     [
+      608,
+      1285
+     ],
+     [
+      608,
+      1335
+     ],
+     [
+      505,
+      1335
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    563,
+    1310
+   ]
+  },
+  {
+   "id": "satranc-ati",
+   "deger": 9,
+   "ad": {
+    "tr": "Satranç atı",
+    "en": "Chess Knight"
+   },
+   "arti": [
+    [
+     639,
+     1472
+    ]
+   ],
+   "kutu": [
+    611,
+    1412,
+    663,
+    1517
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      605,
+      1406
+     ],
+     [
+      669,
+      1406
+     ],
+     [
+      669,
+      1523
+     ],
+     [
+      605,
+      1523
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    639,
+    1472
+   ]
+  },
+  {
+   "id": "buyutec",
+   "deger": 13,
+   "ad": {
+    "tr": "Büyüteç",
+    "en": "Magnifying Glass"
+   },
+   "arti": [
+    [
+     486,
+     1596
+    ]
+   ],
+   "kutu": [
+    393,
+    1577,
+    525,
+    1664
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      386,
+      1570
+     ],
+     [
+      532,
+      1570
+     ],
+     [
+      532,
+      1671
+     ],
+     [
+      386,
+      1671
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    486,
+    1596
+   ]
+  },
+  {
+   "id": "bisiklet",
+   "deger": 15,
+   "ad": {
+    "tr": "Bisiklet",
+    "en": "Bicycle"
+   },
+   "arti": [
+    [
+     1210,
+     1579
+    ]
+   ],
+   "kutu": [
+    1120,
+    1501,
+    1297,
+    1625
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1110,
+      1491
+     ],
+     [
+      1307,
+      1491
+     ],
+     [
+      1307,
+      1635
+     ],
+     [
+      1110,
+      1635
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1210,
+    1579
+   ]
+  },
+  {
+   "id": "muzik-kutusu",
+   "deger": 16,
+   "ad": {
+    "tr": "Müzik kutusu",
+    "en": "Music Box"
+   },
+   "arti": [
+    [
+     1347,
+     1387
+    ]
+   ],
+   "kutu": [
+    1278,
+    1305,
+    1416,
+    1446
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1270,
+      1297
+     ],
+     [
+      1424,
+      1297
+     ],
+     [
+      1424,
+      1454
+     ],
+     [
+      1270,
+      1454
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1347,
+    1387
+   ]
+  },
+  {
+   "id": "palamut",
+   "deger": 18,
+   "ad": {
+    "tr": "Meşe palamudu",
+    "en": "Acorn"
+   },
+   "arti": [
+    [
+     1677,
+     1459
+    ]
+   ],
+   "kutu": [
+    1667,
+    1445,
+    1709,
+    1480
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1661,
+      1439
+     ],
+     [
+      1715,
+      1439
+     ],
+     [
+      1715,
+      1486
+     ],
+     [
+      1661,
+      1486
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1677,
+    1459
+   ]
+  },
+  {
+   "id": "ingiliz-anahtari",
+   "deger": 22,
+   "ad": {
+    "tr": "İngiliz anahtarı",
+    "en": "Wrench"
+   },
+   "arti": [
+    [
+     102,
+     2140
+    ]
+   ],
+   "kutu": [
+    67,
+    2098,
+    152,
+    2213
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      61,
+      2092
+     ],
+     [
+      158,
+      2092
+     ],
+     [
+      158,
+      2219
+     ],
+     [
+      61,
+      2219
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    102,
+    2140
+   ]
+  }
+ ],
+ "kapak": {
+  "renkli": "harita-04/kapak-renkli.webp",
+  "cizgi": "harita-04/kapak-cizgi.webp"
+ }
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1a26" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Peek &amp; Paint</title>
+  <link rel="icon" href="data:," />
+  <script type="module" crossorigin src="./assets/index-CY2CADa8.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkBLN3HV.css">
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icon-512.png" />
+  <meta name="apple-mobile-web-app-title" content="Peek &amp; Paint" />
+</head>
+<body>
+  <!-- Ana ekran -->
+  <section id="ana" class="ekran gorunur" aria-label="Haritalar">
+    <div class="ana-arka" aria-hidden="true"></div>
+    <header class="ana-bas">
+      <p class="ust-yazi" data-t="altBaslik">Bir boyama kitabı macerası</p>
+      <h1 class="logo">Peek &amp; <em>Paint</em></h1>
+    </header>
+    <ul id="haritalar" class="haritalar"></ul>
+  </section>
+
+  <!-- Oyun ekranı -->
+  <section id="oyun" class="ekran" aria-label="Oyun">
+    <div id="sahne-kap" class="sahne-kap">
+      <div id="cerceve" class="cerceve" aria-hidden="true"></div>
+      <canvas id="sahne" aria-label="Sahne"></canvas>
+      <div id="katman" class="katman" aria-hidden="true"></div>
+    </div>
+
+    <header class="ust" id="ust">
+      <button class="yuvarlak" id="menu-dugme" aria-label="Menü">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h9" /></svg>
+      </button>
+      <div class="baslik">
+        <span id="harita-adi" class="harita-adi"></span>
+        <span class="ilerleme"><span id="sayac" class="sayac">0 / 0</span><span class="cubuk"><i id="cubuk"></i></span></span>
+      </div>
+      <div class="ipuclari">
+        <button class="yuvarlak ipucu" id="pusula-dugme" aria-label="Pusula ipucu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path class="dolu" d="M14.8 9.2 13 13 9.2 14.8 11 11z" /></svg>
+          <b id="pusula-hak">3</b>
+        </button>
+        <button class="yuvarlak ipucu" id="buyutec-dugme" aria-label="Büyüteç ipucu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" /><path d="m15 15 5 5" /></svg>
+          <b id="buyutec-hak">3</b>
+        </button>
+      </div>
+    </header>
+
+    <footer class="tepsi" id="tepsi">
+      <div class="tepsi-bas">
+        <span id="liste-bilgi" class="liste-bilgi"></span>
+        <span class="kaydir">
+          <button class="ok" id="ok-geri" aria-label="Önceki nesneler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 8 12l7 7" /></svg></button>
+          <span data-t="kaydir">Kaydır</span>
+          <button class="ok" id="ok-ileri" aria-label="Sonraki nesneler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7" /></svg></button>
+        </span>
+      </div>
+      <div class="liste-kap" id="liste-kap"><ol id="liste" class="liste" aria-label="Bulunacak nesneler"></ol></div>
+    </footer>
+
+    <div id="pusula" class="pusula" aria-hidden="true">
+      <svg viewBox="0 0 120 120">
+        <circle cx="60" cy="60" r="54" class="p-dis" />
+        <circle cx="60" cy="60" r="44" class="p-ic" />
+        <g class="p-isaret"><path d="M60 10v8M60 102v8M10 60h8M102 60h8" /></g>
+        <g id="igne"><path d="M60 18 68 60H52z" class="p-kuzey" /><path d="M60 102 52 60h16z" class="p-guney" /></g>
+        <circle cx="60" cy="60" r="5" class="p-orta" />
+      </svg>
+      <span id="pusula-ad" class="pusula-ad"></span>
+    </div>
+
+    <div id="kilit" class="kilit" aria-live="assertive">
+      <div class="kilit-kart">
+        <svg viewBox="0 0 44 44" class="kilit-halka"><circle cx="22" cy="22" r="19" /><circle id="kilit-ilerleme" cx="22" cy="22" r="19" /></svg>
+        <p data-t="kilit">Biraz yavaş… gözlerini dinlendir.</p>
+      </div>
+    </div>
+
+    <div id="bildirim" class="bildirim" role="status" aria-live="polite"></div>
+
+    <div id="yonlendirme" class="perde yonlendirme" role="dialog" aria-modal="true" aria-labelledby="yon-metin">
+      <div class="kart">
+        <p class="ust-yazi"><span data-t="nasil">Nasıl oynanır</span> · <span id="yon-adim">1 / 3</span></p>
+        <p id="yon-metin" class="yon-metin"></p>
+        <button class="dugme ana-dugme" id="yon-ileri"></button>
+        <button class="dugme" id="yon-atla" data-t="atla">Atla</button>
+      </div>
+    </div>
+
+    <div id="menu" class="perde" role="dialog" aria-modal="true" aria-labelledby="menu-baslik">
+      <div class="kart">
+        <h2 id="menu-baslik" data-t="duraklat">Duraklatıldı</h2>
+        <button class="dugme ana-dugme" id="devam" data-t="devam">Devam et</button>
+        <button class="dugme" id="yeniden" data-t="yeniden">Baştan başla</button>
+        <button class="dugme" id="ses-dugme"></button>
+        <button class="dugme" id="haritalara" data-t="haritalar">Haritalar</button>
+      </div>
+    </div>
+
+    <div id="son" class="perde son" role="dialog" aria-modal="true" aria-labelledby="son-baslik">
+      <div class="kart">
+        <p class="ust-yazi" data-t="tamam">Sahne tamamlandı</p>
+        <h2 id="son-baslik"></h2>
+        <div class="yildizlar" id="yildizlar"></div>
+        <dl class="istatistik" id="istatistik"></dl>
+        <div class="bonus-kutu" id="bonus-kutu"></div>
+        <button class="dugme ana-dugme" id="son-sonraki" data-t="sonraki" hidden>Sonraki sahne</button>
+        <button class="dugme" id="son-haritalar" data-t="haritalar">Haritalar</button>
+        <button class="dugme" id="son-tekrar" data-t="tekrar">Tekrar oyna</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,669 @@
+{
+ "id": "harita-01",
+ "ad": {
+  "tr": "Liman Malzemecisi",
+  "en": "The Harbour Chandlery"
+ },
+ "renkli": "harita-01/renkli.webp",
+ "cizgi": "harita-01/cizgi.webp",
+ "maske": "harita-01/maske.png",
+ "genislik": 1792,
+ "yukseklik": 2400,
+ "nesneler": [
+  {
+   "id": "dumen",
+   "deger": 1,
+   "ad": {
+    "tr": "Dümen",
+    "en": "Ship's Wheel"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      750,
+      140
+     ],
+     [
+      1070,
+      140
+     ],
+     [
+      1070,
+      520
+     ],
+     [
+      750,
+      520
+     ]
+    ]
+   },
+   "arti": [
+    [
+     892,
+     335
+    ],
+    [
+     935,
+     165
+    ],
+    [
+     812,
+     182
+    ],
+    [
+     1018,
+     252
+    ],
+    [
+     1025,
+     388
+    ],
+    [
+     960,
+     500
+    ],
+    [
+     775,
+     420
+    ],
+    [
+     772,
+     295
+    ]
+   ],
+   "delik": [
+    [
+     929,
+     281
+    ],
+    [
+     954,
+     328
+    ],
+    [
+     939,
+     379
+    ],
+    [
+     901,
+     402
+    ],
+    [
+     861,
+     394
+    ],
+    [
+     831,
+     350
+    ],
+    [
+     843,
+     293
+    ],
+    [
+     883,
+     268
+    ]
+   ],
+   "not": "Kollar arası duvar: kol açıları görselden okundu (281,333,16,65,99,141,194,242°), boşluk noktaları aralarında; her boşluk SAM ile ayrı bulunup çıkarılır.",
+   "delikTemizle": true,
+   "yumusat": true,
+   "kutu": [
+    755,
+    140,
+    1045,
+    515
+   ]
+  },
+  {
+   "id": "sekstant",
+   "deger": 2,
+   "ad": {
+    "tr": "Sekstant",
+    "en": "Sextant"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      500,
+      735
+     ],
+     [
+      665,
+      735
+     ],
+     [
+      665,
+      875
+     ],
+     [
+      500,
+      875
+     ]
+    ]
+   },
+   "arti": [
+    [
+     590,
+     820
+    ],
+    [
+     570,
+     755
+    ],
+    [
+     552,
+     780
+    ],
+    [
+     610,
+     760
+    ],
+    [
+     640,
+     790
+    ]
+   ]
+  },
+  {
+   "id": "makas",
+   "deger": 3,
+   "ad": {
+    "tr": "Makas",
+    "en": "Scissors"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      166,
+      798
+     ],
+     [
+      282,
+      798
+     ],
+     [
+      282,
+      972
+     ],
+     [
+      166,
+      972
+     ]
+    ]
+   },
+   "arti": [
+    [
+     186,
+     845
+    ],
+    [
+     229,
+     830
+    ],
+    [
+     240,
+     870
+    ],
+    [
+     237,
+     888
+    ],
+    [
+     245,
+     940
+    ],
+    [
+     262,
+     930
+    ]
+   ]
+  },
+  {
+   "id": "pense",
+   "deger": 4,
+   "ad": {
+    "tr": "Pense",
+    "en": "Pliers"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1690,
+      655
+     ],
+     [
+      1775,
+      655
+     ],
+     [
+      1775,
+      885
+     ],
+     [
+      1690,
+      885
+     ]
+    ]
+   }
+  },
+  {
+   "id": "cep-saati",
+   "deger": 6,
+   "ad": {
+    "tr": "Cep Saati",
+    "en": "Pocket Watch"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      128,
+      1238
+     ],
+     [
+      222,
+      1238
+     ],
+     [
+      222,
+      1358
+     ],
+     [
+      128,
+      1358
+     ]
+    ]
+   },
+   "arti": [
+    [
+     175,
+     1315
+    ],
+    [
+     146,
+     1267
+    ],
+    [
+     160,
+     1255
+    ],
+    [
+     157,
+     1273
+    ]
+   ]
+  },
+  {
+   "id": "kum-saati",
+   "deger": 7,
+   "ad": {
+    "tr": "Kum Saati",
+    "en": "Hourglass"
+   },
+   "doldur": true,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      780,
+      1150
+     ],
+     [
+      845,
+      1150
+     ],
+     [
+      845,
+      1295
+     ],
+     [
+      780,
+      1295
+     ]
+    ]
+   }
+  },
+  {
+   "id": "yelkenli",
+   "deger": 8,
+   "ad": {
+    "tr": "Model Yelkenli",
+    "en": "Model Sailboat"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      630,
+      1405
+     ],
+     [
+      805,
+      1405
+     ],
+     [
+      805,
+      1582
+     ],
+     [
+      630,
+      1582
+     ]
+    ]
+   }
+  },
+  {
+   "id": "borazan",
+   "deger": 9,
+   "ad": {
+    "tr": "Borazan",
+    "en": "Bugle"
+   },
+   "doldur": false,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1425,
+      830
+     ],
+     [
+      1545,
+      830
+     ],
+     [
+      1545,
+      1145
+     ],
+     [
+      1425,
+      1145
+     ]
+    ]
+   }
+  },
+  {
+   "id": "satranc-ati",
+   "deger": 10,
+   "ad": {
+    "tr": "Satranç Atı",
+    "en": "Chess Knight"
+   },
+   "doldur": true,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1482,
+      1498
+     ],
+     [
+      1558,
+      1498
+     ],
+     [
+      1558,
+      1622
+     ],
+     [
+      1482,
+      1622
+     ]
+    ]
+   },
+   "arti": [
+    [
+     1512,
+     1560
+    ],
+    [
+     1512,
+     1602
+    ]
+   ]
+  },
+  {
+   "id": "dalgic-migferi",
+   "deger": 11,
+   "ad": {
+    "tr": "Dalgıç Miğferi",
+    "en": "Diving Helmet"
+   },
+   "doldur": true,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      90,
+      1720
+     ],
+     [
+      495,
+      1720
+     ],
+     [
+      495,
+      2175
+     ],
+     [
+      90,
+      2175
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pusula",
+   "deger": 12,
+   "ad": {
+    "tr": "Pusula",
+    "en": "Compass"
+   },
+   "doldur": true,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      228,
+      2100
+     ],
+     [
+      380,
+      2100
+     ],
+     [
+      380,
+      2238
+     ],
+     [
+      228,
+      2238
+     ]
+    ]
+   },
+   "arti": [
+    [
+     290,
+     2190
+    ],
+    [
+     371,
+     2208
+    ],
+    [
+     352,
+     2216
+    ],
+    [
+     340,
+     2212
+    ]
+   ]
+  },
+  {
+   "id": "gozluk",
+   "deger": 13,
+   "ad": {
+    "tr": "Gözlük",
+    "en": "Spectacles"
+   },
+   "doldur": true,
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1435,
+      1635
+     ],
+     [
+      1590,
+      1635
+     ],
+     [
+      1590,
+      1715
+     ],
+     [
+      1435,
+      1715
+     ]
+    ]
+   }
+  },
+  {
+   "id": "tirbuson",
+   "deger": 14,
+   "ad": {
+    "tr": "Tirbuşon",
+    "en": "Corkscrew"
+   },
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      528,
+      2178
+     ],
+     [
+      768,
+      2178
+     ],
+     [
+      768,
+      2322
+     ],
+     [
+      528,
+      2322
+     ]
+    ]
+   },
+   "arti": [
+    [
+     600,
+     2225
+    ],
+    [
+     636,
+     2243
+    ],
+    [
+     665,
+     2262
+    ],
+    [
+     686,
+     2275
+    ],
+    [
+     697,
+     2290
+    ],
+    [
+     712,
+     2295
+    ],
+    [
+     745,
+     2302
+    ]
+   ]
+  }
+ ],
+ "bonus": {
+  "id": "altin-fener",
+  "deger": 200,
+  "ad": {
+   "tr": "Altın Fener",
+   "en": "Golden Lantern"
+  },
+  "doldur": true,
+  "sekil": {
+   "tur": "cokgen",
+   "noktalar": [
+    [
+     1088,
+     912
+    ],
+    [
+     1168,
+     912
+    ],
+    [
+     1168,
+     1064
+    ],
+    [
+     1088,
+     1064
+    ]
+   ]
+  },
+  "kutu": [
+   1092,
+   915,
+   1152,
+   1062
+  ],
+  "arti": [
+   [
+    1124,
+    1030
+   ],
+   [
+    1145,
+    1013
+   ],
+   [
+    1156,
+    1012
+   ],
+   [
+    1150,
+    1006
+   ],
+   [
+    1150,
+    1021
+   ]
+  ],
+  "cikar": [
+   {
+    "tur": "daire",
+    "x": 1150,
+    "y": 1013,
+    "r": 4
+   }
+  ]
+ },
+ "kapak": {
+  "renkli": "harita-01/kapak-renkli.webp",
+  "cizgi": "harita-01/kapak-cizgi.webp"
+ },
+ "yedekNesneler": []
+}

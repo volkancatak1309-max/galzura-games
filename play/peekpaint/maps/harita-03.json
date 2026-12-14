@@ -1,0 +1,969 @@
+{
+ "id": "harita-03",
+ "ad": {
+  "tr": "Kedili Antikacı",
+  "en": "The Antique Shop Cat"
+ },
+ "renkli": "harita-03/renkli.webp",
+ "cizgi": "harita-03/cizgi.webp",
+ "maske": "harita-03/maske.png",
+ "genislik": 1792,
+ "yukseklik": 2400,
+ "nesneler": [
+  {
+   "id": "fincan",
+   "deger": 3,
+   "ad": {
+    "tr": "Çay fincanı",
+    "en": "Teacup"
+   },
+   "arti": [
+    [
+     150,
+     705
+    ]
+   ],
+   "kutu": [
+    101,
+    679,
+    201,
+    746
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      95,
+      673
+     ],
+     [
+      207,
+      673
+     ],
+     [
+      207,
+      752
+     ],
+     [
+      95,
+      752
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    150,
+    705
+   ]
+  },
+  {
+   "id": "maske",
+   "deger": 4,
+   "ad": {
+    "tr": "Tiyatro maskesi",
+    "en": "Theatre Mask"
+   },
+   "arti": [
+    [
+     760,
+     830
+    ]
+   ],
+   "kutu": [
+    719,
+    660,
+    822,
+    909
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      705,
+      646
+     ],
+     [
+      836,
+      646
+     ],
+     [
+      836,
+      923
+     ],
+     [
+      705,
+      923
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    760,
+    830
+   ]
+  },
+  {
+   "id": "tren",
+   "deger": 7,
+   "ad": {
+    "tr": "Oyuncak tren",
+    "en": "Toy Train"
+   },
+   "arti": [
+    [
+     1240,
+     995
+    ]
+   ],
+   "kutu": [
+    1152,
+    923,
+    1327,
+    1056
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1142,
+      913
+     ],
+     [
+      1337,
+      913
+     ],
+     [
+      1337,
+      1066
+     ],
+     [
+      1142,
+      1066
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1240,
+    995
+   ]
+  },
+  {
+   "id": "yelpaze",
+   "deger": 10,
+   "ad": {
+    "tr": "Yelpaze",
+    "en": "Hand Fan"
+   },
+   "arti": [
+    [
+     155,
+     1520
+    ]
+   ],
+   "kutu": [
+    51,
+    1474,
+    239,
+    1626
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      40,
+      1463
+     ],
+     [
+      250,
+      1463
+     ],
+     [
+      250,
+      1637
+     ],
+     [
+      40,
+      1637
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    155,
+    1520
+   ]
+  },
+  {
+   "id": "topac",
+   "deger": 11,
+   "ad": {
+    "tr": "Topaç",
+    "en": "Spinning Top"
+   },
+   "arti": [
+    [
+     305,
+     1570
+    ]
+   ],
+   "kutu": [
+    261,
+    1495,
+    374,
+    1606
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      255,
+      1489
+     ],
+     [
+      380,
+      1489
+     ],
+     [
+      380,
+      1612
+     ],
+     [
+      255,
+      1612
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    305,
+    1570
+   ]
+  },
+  {
+   "id": "zar",
+   "deger": 12,
+   "ad": {
+    "tr": "Zar",
+    "en": "Dice"
+   },
+   "arti": [
+    [
+     765,
+     1560
+    ]
+   ],
+   "kutu": [
+    750,
+    1535,
+    787,
+    1572
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      744,
+      1529
+     ],
+     [
+      793,
+      1529
+     ],
+     [
+      793,
+      1578
+     ],
+     [
+      744,
+      1578
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    765,
+    1560
+   ]
+  },
+  {
+   "id": "kum-saati",
+   "deger": 14,
+   "ad": {
+    "tr": "Kum saati",
+    "en": "Hourglass"
+   },
+   "arti": [
+    [
+     1490,
+     1490
+    ]
+   ],
+   "kutu": [
+    1437,
+    1386,
+    1545,
+    1599
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1425,
+      1374
+     ],
+     [
+      1557,
+      1374
+     ],
+     [
+      1557,
+      1611
+     ],
+     [
+      1425,
+      1611
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1490,
+    1490
+   ]
+  },
+  {
+   "id": "makas",
+   "deger": 16,
+   "ad": {
+    "tr": "Makas",
+    "en": "Scissors"
+   },
+   "arti": [
+    [
+     1130,
+     1624
+    ],
+    [
+     1213,
+     1701
+    ],
+    [
+     1269,
+     1676
+    ]
+   ],
+   "kutu": [
+    1075,
+    1580,
+    1300,
+    1730
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1069,
+      1574
+     ],
+     [
+      1306,
+      1574
+     ],
+     [
+      1306,
+      1736
+     ],
+     [
+      1069,
+      1736
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    1240,
+    1650
+   ]
+  },
+  {
+   "id": "yuksuk",
+   "deger": 17,
+   "ad": {
+    "tr": "Yüksük",
+    "en": "Thimble"
+   },
+   "arti": [
+    [
+     1490,
+     1730
+    ]
+   ],
+   "kutu": [
+    1467,
+    1689,
+    1523,
+    1760
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1461,
+      1683
+     ],
+     [
+      1529,
+      1683
+     ],
+     [
+      1529,
+      1766
+     ],
+     [
+      1461,
+      1766
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1490,
+    1730
+   ]
+  },
+  {
+   "id": "tuy",
+   "deger": 18,
+   "ad": {
+    "tr": "Tüy kalem",
+    "en": "Quill"
+   },
+   "arti": [
+    [
+     1580,
+     1790
+    ],
+    [
+     1487,
+     1799
+    ],
+    [
+     1698,
+     1755
+    ]
+   ],
+   "kutu": [
+    1460,
+    1745,
+    1750,
+    1812
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1454,
+      1739
+     ],
+     [
+      1756,
+      1739
+     ],
+     [
+      1756,
+      1818
+     ],
+     [
+      1454,
+      1818
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    1580,
+    1790
+   ]
+  }
+ ],
+ "bonus": {
+  "id": "altin-fener",
+  "deger": 200,
+  "ad": {
+   "tr": "Altın Fener",
+   "en": "Golden Lantern"
+  },
+  "arti": [
+   [
+    1690,
+    1270
+   ]
+  ],
+  "kutu": [
+   1673,
+   1227,
+   1708,
+   1303
+  ],
+  "sekil": {
+   "tur": "cokgen",
+   "noktalar": [
+    [
+     1667,
+     1221
+    ],
+    [
+     1714,
+     1221
+    ],
+    [
+     1714,
+     1309
+    ],
+    [
+     1667,
+     1309
+    ]
+   ]
+  },
+  "yumusat": true,
+  "nokta": [
+   1690,
+   1270
+  ]
+ },
+ "yedekNesneler": [
+  {
+   "id": "gemi",
+   "deger": 1,
+   "ad": {
+    "tr": "Yelkenli gemi",
+    "en": "Model Ship"
+   },
+   "arti": [
+    [
+     585,
+     737
+    ],
+    [
+     533,
+     650
+    ],
+    [
+     631,
+     665
+    ],
+    [
+     585,
+     665
+    ]
+   ],
+   "kutu": [
+    455,
+    560,
+    675,
+    765
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      449,
+      554
+     ],
+     [
+      681,
+      554
+     ],
+     [
+      681,
+      771
+     ],
+     [
+      449,
+      771
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [
+    [
+     477,
+     727
+    ]
+   ],
+   "elle": true,
+   "nokta": [
+    585,
+    665
+   ]
+  },
+  {
+   "id": "kafes",
+   "deger": 2,
+   "ad": {
+    "tr": "Kuş kafesi",
+    "en": "Birdcage"
+   },
+   "arti": [
+    [
+     1096,
+     553
+    ],
+    [
+     1096,
+     378
+    ]
+   ],
+   "kutu": [
+    990,
+    295,
+    1195,
+    590
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      984,
+      289
+     ],
+     [
+      1201,
+      289
+     ],
+     [
+      1201,
+      596
+     ],
+     [
+      984,
+      596
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [],
+   "elle": true,
+   "nokta": [
+    1095,
+    450
+   ],
+   "kafesBosluk": "0058-r2"
+  },
+  {
+   "id": "kure",
+   "deger": 5,
+   "ad": {
+    "tr": "Dünya küresi",
+    "en": "Globe"
+   },
+   "arti": [
+    [
+     410,
+     900
+    ]
+   ],
+   "kutu": [
+    325,
+    835,
+    496,
+    1043
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      313,
+      823
+     ],
+     [
+      508,
+      823
+     ],
+     [
+      508,
+      1055
+     ],
+     [
+      313,
+      1055
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    410,
+    900
+   ]
+  },
+  {
+   "id": "mandolin",
+   "deger": 6,
+   "ad": {
+    "tr": "Mandolin",
+    "en": "Mandolin"
+   },
+   "arti": [
+    [
+     1050,
+     1110
+    ]
+   ],
+   "kutu": [
+    963,
+    759,
+    1129,
+    1219
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      936,
+      732
+     ],
+     [
+      1156,
+      732
+     ],
+     [
+      1156,
+      1246
+     ],
+     [
+      936,
+      1246
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1050,
+    1110
+   ]
+  },
+  {
+   "id": "masa-saati",
+   "deger": 8,
+   "ad": {
+    "tr": "Masa saati",
+    "en": "Mantel Clock"
+   },
+   "arti": [
+    [
+     575,
+     1300
+    ],
+    [
+     520,
+     1450
+    ],
+    [
+     650,
+     1455
+    ],
+    [
+     470,
+     1300
+    ],
+    [
+     600,
+     1180
+    ]
+   ],
+   "kutu": [
+    425,
+    1160,
+    705,
+    1495
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      409,
+      1159
+     ],
+     [
+      706,
+      1159
+     ],
+     [
+      706,
+      1476
+     ],
+     [
+      409,
+      1476
+     ]
+    ]
+   },
+   "yumusat": true,
+   "eksi": [
+    [
+     440,
+     1372
+    ],
+    [
+     470,
+     1190
+    ]
+   ],
+   "elle": true,
+   "doldur": true,
+   "nokta": [
+    555,
+    1300
+   ],
+   "tasma0058r2": true
+  },
+  {
+   "id": "caydanlik",
+   "deger": 9,
+   "ad": {
+    "tr": "Pirinç çaydanlık",
+    "en": "Brass Kettle"
+   },
+   "arti": [
+    [
+     330,
+     1430
+    ]
+   ],
+   "kutu": [
+    180,
+    1312,
+    452,
+    1528
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      164,
+      1296
+     ],
+     [
+      468,
+      1296
+     ],
+     [
+      468,
+      1544
+     ],
+     [
+      164,
+      1544
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    330,
+    1430
+   ]
+  },
+  {
+   "id": "fotograf-makinesi",
+   "deger": 13,
+   "ad": {
+    "tr": "Fotoğraf makinesi",
+    "en": "Bellows Camera"
+   },
+   "arti": [
+    [
+     1300,
+     1480
+    ]
+   ],
+   "kutu": [
+    1173,
+    1348,
+    1393,
+    1606
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1158,
+      1333
+     ],
+     [
+      1408,
+      1333
+     ],
+     [
+      1408,
+      1621
+     ],
+     [
+      1158,
+      1621
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1300,
+    1480
+   ]
+  },
+  {
+   "id": "sandalye",
+   "deger": 15,
+   "ad": {
+    "tr": "Sandalye",
+    "en": "Miniature Chair"
+   },
+   "arti": [
+    [
+     1650,
+     1480
+    ]
+   ],
+   "kutu": [
+    1540,
+    1417,
+    1732,
+    1735
+   ],
+   "sekil": {
+    "tur": "cokgen",
+    "noktalar": [
+     [
+      1521,
+      1398
+     ],
+     [
+      1751,
+      1398
+     ],
+     [
+      1751,
+      1754
+     ],
+     [
+      1521,
+      1754
+     ]
+    ]
+   },
+   "yumusat": true,
+   "nokta": [
+    1650,
+    1480
+   ]
+  }
+ ],
+ "kapak": {
+  "renkli": "harita-03/kapak-renkli.webp",
+  "cizgi": "harita-03/kapak-cizgi.webp"
+ }
+}
