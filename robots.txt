@@ -10,7 +10,15 @@ User-agent: OAI-SearchBot
 Allow: /
 Disallow: /play/
 
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /play/
+
 User-agent: ClaudeBot
+Allow: /
+Disallow: /play/
+
+User-agent: Claude-SearchBot
 Allow: /
 Disallow: /play/
 

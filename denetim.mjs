@@ -13,7 +13,7 @@ const SITE = 'https://games.galzura.com';
 const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const ekranAt = process.argv.indexOf('--ekran');
 const EKRAN = ekranAt > 0 ? resolve(process.argv[ekranAt + 1]) : null;
-const BOTLAR = ['GPTBot', 'OAI-SearchBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
+const BOTLAR = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'Applebot-Extended', 'Bingbot'];
 
 const hatalar = [];
 const hata = (s) => { hatalar.push(s); console.log('  HATA', s); };
