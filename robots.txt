@@ -1,25 +1,33 @@
 User-agent: *
 Allow: /
+Disallow: /play/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /play/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /play/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /play/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /play/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /play/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /play/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /play/
 
 Sitemap: https://games.galzura.com/sitemap.xml

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#d8d1c6" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Tuglo</title>
+  <style>html:not(.ready) body>:not(canvas){visibility:hidden}html{background:#d8d1c6}</style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23E3242B%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a6f%27/%3E%3C/svg%3E" />
+  <script type="module" crossorigin src="./assets/index-BJFJS9gI.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B3J43n20.css">
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icon-512.png" />
+  <meta name="apple-mobile-web-app-title" content="Tuglo" />
+</head>
+<body data-screen="home">
+  <canvas id="c"></canvas>
+
+  <!-- Ana ekran -->
+  <section id="home" class="screen">
+    <div class="veil"></div>
+    <button class="round" id="sound" aria-label="Sound and vibration" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z" /><path class="on" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /><path class="off" d="M16 9.5l5 5M21 9.5l-5 5" /></svg></button>
+    <div class="brand">
+      <div class="mark" aria-hidden="true"><i style="--c:#E3242B"></i><i style="--c:#F6BE12"></i><i style="--c:#1F6FE5"></i><i style="--c:#17A05D"></i></div>
+      <h1>Tuglo</h1>
+      <p>Slide it out. Watch it burst.</p>
+    </div>
+    <div class="dock">
+      <button class="btn primary" id="play"><span>Play</span><small id="play-level">Level 1</small></button>
+      <button class="btn ghost" id="to-levels">All levels</button>
+    </div>
+  </section>
+
+  <!-- Bölüm seçimi -->
+  <section id="levels" class="screen">
+    <header class="bar"><button class="round" id="levels-back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button><h2>Levels</h2><span class="round-spacer"></span></header>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- Oyun -->
+  <section id="game" class="screen">
+    <header class="hud-top" id="hud-top">
+      <div class="lvl"><span class="eyebrow" id="lvl-no">Level 1</span><h2 id="lvl-name">First Pull</h2></div>
+      <p class="hint" id="hint" hidden>Drag each brick out through the gate of its color</p>
+      <div class="timer" id="timer" hidden><svg viewBox="0 0 36 40"><path class="crown" d="M14 3.5h8M18 3.5v4" /><circle class="track" cx="18" cy="23" r="13" /><circle class="prog" id="timer-prog" cx="18" cy="23" r="13" transform="rotate(-90 18 23)" /></svg><span id="timer-txt">1:30</span></div>
+      <div class="combo" id="combo" aria-live="polite"></div>
+    </header>
+    <footer class="hud-bottom" id="hud-bottom">
+      <button class="round" id="game-back" aria-label="Levels"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8" /><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8" /><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8" /><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8" /></svg></button>
+      <div class="moves"><span class="eyebrow">Moves</span><b id="moves">0</b></div>
+      <button class="round" id="restart" aria-label="Restart"><svg viewBox="0 0 24 24"><path d="M5.5 12a6.5 6.5 0 1 0 2-4.7" /><path d="M5 4.5v4h4" /></svg></button>
+    </footer>
+  </section>
+
+  <!-- Bölüm sonu / kayıp: alt sayfa -->
+  <div class="sheet-wrap" id="sheet-wrap">
+    <div class="sheet" id="win">
+      <span class="eyebrow" id="win-lvl">Level 1</span>
+      <h3>Cleared</h3>
+      <div class="stars" id="stars">
+        <svg viewBox="0 0 48 48" class="star"><path d="M24 4.5l5.9 12 13.2 1.9-9.55 9.3 2.25 13.1L24 34.6l-11.8 6.2 2.25-13.1L4.9 18.4l13.2-1.9z" /></svg>
+        <svg viewBox="0 0 48 48" class="star big"><path d="M24 4.5l5.9 12 13.2 1.9-9.55 9.3 2.25 13.1L24 34.6l-11.8 6.2 2.25-13.1L4.9 18.4l13.2-1.9z" /></svg>
+        <svg viewBox="0 0 48 48" class="star"><path d="M24 4.5l5.9 12 13.2 1.9-9.55 9.3 2.25 13.1L24 34.6l-11.8 6.2 2.25-13.1L4.9 18.4l13.2-1.9z" /></svg>
+      </div>
+      <p class="stat" id="win-stat">4 moves · best possible 4</p>
+      <button class="btn primary wide" id="next">Next</button>
+      <button class="btn ghost" id="replay">Replay</button>
+    </div>
+    <div class="sheet" id="lose">
+      <span class="eyebrow">Time's up</span>
+      <h3 id="lose-title">1 brick left!</h3>
+      <p class="stat" id="lose-sub">So close. Take a little more time.</p>
+      <button class="btn primary wide accent" id="more-time"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7.5" /><path d="M12 9.5V13l2.5 1.5M9.5 3h5" /></svg>+20 s</button>
+      <button class="btn ghost" id="retry">Retry level</button>
+    </div>
+  </div>
+
+</body>
+</html>

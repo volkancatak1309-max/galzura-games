@@ -21,7 +21,7 @@ const tamam = (s) => console.log('  ok  ', s);
 
 // ---------- Yerel sunucu: Vercel'deki gibi (dizin/index.html, 404.html, vercel.json başlıkları) ----------
 const vercel = JSON.parse(readFileSync(join(KOK, 'vercel.json'), 'utf8'));
-const basliklar = Object.fromEntries(vercel.headers.flatMap((h) => h.headers.map((x) => [x.key, x.value])));
+const basliklar = Object.fromEntries(vercel.headers.filter((h) => !h.source.startsWith('/play/')).flatMap((h) => h.headers.map((x) => [x.key, x.value])));
 const TUR = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.woff2': 'font/woff2', '.svg': 'image/svg+xml', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
 const dosyaMi = (p) => existsSync(p) && statSync(p).isFile();
 
@@ -54,7 +54,7 @@ const yerelYol = (href) => href.startsWith(SITE) ? href.slice(SITE.length) || '/
 function sayfalariBul(dizin, onek = '/') {
   const sonuc = [];
   for (const g of readdirSync(dizin, { withFileTypes: true })) {
-    if (g.name.startsWith('.') || g.name === 'node_modules') continue;
+    if (g.name.startsWith('.') || g.name === 'node_modules' || (onek === '/' && g.name === 'play')) continue; // /play/ = dizine kapalı oyun denemesi (0179), site sayfası değil
     if (g.isDirectory()) sonuc.push(...sayfalariBul(join(dizin, g.name), `${onek}${g.name}/`));
     else if (g.name === 'index.html') sonuc.push(onek);
   }
@@ -129,7 +129,7 @@ if (yok.durum === 404 && (yok.metin.match(/<h1[\s>]/g) || []).length === 1 && yo
 else hata(`404 sayfası: durum ${yok.durum}`);
 const robots = readFileSync(join(KOK, 'robots.txt'), 'utf8').replace(/\r\n/g, '\n');
 const eksikBot = BOTLAR.filter((b) => !robots.includes(`User-agent: ${b}\nAllow: /`));
-if (!eksikBot.length && robots.includes(`Sitemap: ${SITE}/sitemap.xml`) && !/Disallow:\s*\//.test(robots)) tamam(`robots.txt herkese açık, ${BOTLAR.length} bot adıyla, Sitemap satırı var`);
+if (!eksikBot.length && robots.includes(`Sitemap: ${SITE}/sitemap.xml`) && !/Disallow:\s*\/(?!play\/)/.test(robots) && robots.split('User-agent:').slice(1).every((g) => g.includes('Disallow: /play/'))) tamam(`robots.txt herkese açık, ${BOTLAR.length} bot adıyla, Sitemap satırı var`);
 else hata(`robots.txt: eksik bot ${eksikBot.join(',')}`);
 
 console.log('4) Kontrast (site.css :root renkleri)');
