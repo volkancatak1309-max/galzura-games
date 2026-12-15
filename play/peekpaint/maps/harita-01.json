@@ -255,7 +255,7 @@
    "id": "cep-saati",
    "deger": 6,
    "ad": {
-    "tr": "Cep Saati",
+    "tr": "Cep saati",
     "en": "Pocket Watch"
    },
    "sekil": {
@@ -302,7 +302,7 @@
    "id": "kum-saati",
    "deger": 7,
    "ad": {
-    "tr": "Kum Saati",
+    "tr": "Kum saati",
     "en": "Hourglass"
    },
    "doldur": true,
@@ -332,7 +332,7 @@
    "id": "yelkenli",
    "deger": 8,
    "ad": {
-    "tr": "Model Yelkenli",
+    "tr": "Model yelkenli",
     "en": "Model Sailboat"
    },
    "sekil": {
@@ -391,7 +391,7 @@
    "id": "satranc-ati",
    "deger": 10,
    "ad": {
-    "tr": "Satranç Atı",
+    "tr": "Satranç atı",
     "en": "Chess Knight"
    },
    "doldur": true,
@@ -431,7 +431,7 @@
    "id": "dalgic-migferi",
    "deger": 11,
    "ad": {
-    "tr": "Dalgıç Miğferi",
+    "tr": "Dalgıç miğferi",
     "en": "Diving Helmet"
    },
    "doldur": true,
@@ -599,7 +599,7 @@
   "id": "altin-fener",
   "deger": 200,
   "ad": {
-   "tr": "Altın Fener",
+   "tr": "Altın fener",
    "en": "Golden Lantern"
   },
   "doldur": true,

@@ -10,8 +10,8 @@
   <title>Tuglo</title>
   <style>html:not(.ready) body>:not(canvas){visibility:hidden}html{background:#d8d1c6}</style>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23E3242B%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%276%27 fill=%27%23ff6a6f%27/%3E%3C/svg%3E" />
-  <script type="module" crossorigin src="./assets/index-BJFJS9gI.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B3J43n20.css">
+  <script type="module" crossorigin src="./assets/index-B9-1JmCD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BOffzn52.css">
   <meta name="robots" content="noindex, nofollow" />
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="apple-touch-icon" href="./icon-512.png" />
@@ -30,6 +30,13 @@
       <p>Slide it out. Watch it burst.</p>
     </div>
     <div class="dock">
+      <div class="tiers" id="tiers" role="group" aria-label="Difficulty">
+        <button data-tier="easy" aria-pressed="true"><span>Easy</span><small>0 / 30</small></button>
+        <button data-tier="medium" aria-pressed="false"><span>Medium</span><small>0 / 30</small></button>
+        <button data-tier="hard" aria-pressed="false"><span>Hard</span><small>0 / 30</small></button>
+        <button data-tier="expert" aria-pressed="false"><span>Expert</span><small>Only for experts</small></button>
+      </div>
+      <p class="tier-note" id="tier-note" hidden>Long puzzles with little room. Take your time.</p>
       <button class="btn primary" id="play"><span>Play</span><small id="play-level">Level 1</small></button>
       <button class="btn ghost" id="to-levels">All levels</button>
     </div>
@@ -37,7 +44,7 @@
 
   <!-- Bölüm seçimi -->
   <section id="levels" class="screen">
-    <header class="bar"><button class="round" id="levels-back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button><h2>Levels</h2><span class="round-spacer"></span></header>
+    <header class="bar"><button class="round" id="levels-back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg></button><h2 id="levels-title">Levels</h2><span class="round-spacer"></span></header>
     <div class="grid" id="grid"></div>
   </section>
 
@@ -78,6 +85,6 @@
       <button class="btn ghost" id="retry">Retry level</button>
     </div>
   </div>
-
+
 </body>
 </html>
