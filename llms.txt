@@ -6,7 +6,7 @@
 
 A calm hidden-object game: find each item in a black-and-white scene and watch it fill with colour.
 
-- [Peek & Paint privacy policy](https://games.galzura.com/peek-and-paint/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Peek & Paint privacy policy](https://games.galzura.com/peek-and-paint/privacy/): no data collected, no accounts, no in-app purchases; a closable Kinlox promo card every 5 scenes (no ad network, no advertising ID); progress stays on the device.
 - [Peek & Paint support](https://games.galzura.com/peek-and-paint/support/): contact email and answers about progress, hints, sound and deleting data.
 - [Peek & Paint gizlilik politikası (Türkçe)](https://games.galzura.com/tr/peek-and-paint/gizlilik/)
 - [Peek & Paint destek (Türkçe)](https://games.galzura.com/tr/peek-and-paint/destek/)
@@ -15,7 +15,7 @@ A calm hidden-object game: find each item in a black-and-white scene and watch i
 
 A block-sliding puzzle game: drag each brick out through the gate of its colour.
 
-- [Tuglo privacy policy](https://games.galzura.com/tuglo/privacy/): no data collected, no accounts, no ads, no in-app purchases; progress stays on the device.
+- [Tuglo privacy policy](https://games.galzura.com/tuglo/privacy/): no data collected, no accounts, no in-app purchases; a closable Kinlox promo card every 5 levels (no ad network, no advertising ID); progress stays on the device.
 - [Tuglo support](https://games.galzura.com/tuglo/support/): contact email and answers about progress, hints, sound and deleting data.
 - [Tuglo gizlilik politikası (Türkçe)](https://games.galzura.com/tr/tuglo/gizlilik/)
 - [Tuglo destek (Türkçe)](https://games.galzura.com/tr/tuglo/destek/)
